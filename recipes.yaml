@@ -9,7 +9,6 @@ recipes:
           supported_arch:
             - x86_64
             - arm64
-          minimum_ram_gb: 2
           options:
             - name: auth_key
               description: Auth key provided by tailscale
