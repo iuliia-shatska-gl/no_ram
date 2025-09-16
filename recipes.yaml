@@ -1,6 +1,6 @@
 recipes:
-  tailscale:
-    name: Tailscale
+  no_ram:
+    name: no_ram
     description: Installs Tailscale and connects to the tailnet using the provided auth key
     versions:
       v1.0:
